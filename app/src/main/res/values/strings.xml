@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">打车比价助手</string>
+    <string name="current_location">我的位置</string>
+    <string name="enter_destination">输入目的地</string>
+    <string name="get_location">获取位置</string>
+    <string name="select_platforms">选择比价平台</string>
+    <string name="start_compare">🚀 开始比价</string>
+    <string name="preparing">准备中...</string>
+    <string name="result_title">📊 比价结果</string>
+    <string name="cheapest">🏆 全网最低价</string>
+    <string name="go_taxi">去打车</string>
+    <string name="comparing">比价中...</string>
+    
+    <!-- 默认地址 -->
+    <string name="home_address">北京市朝阳区建国路88号</string>
+    <string name="company_address">北京市海淀区中关村大街1号</string>
+    <string name="school_address">北京市海淀区清华大学</string>
+</resources>

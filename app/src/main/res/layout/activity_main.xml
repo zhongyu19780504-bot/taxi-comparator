@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#f5f5f5"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 头部 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/header_bg"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🚖 打车比价助手"
+                android:textColor="#fff"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="自动对比全网最低价"
+                android:textColor="#fff"
+                android:alpha="0.9"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- 输入区域 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp">
+
+            <!-- 起点 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="📍 起点"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <EditText
+                    android:id="@+id/edt_origin"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/input_bg"
+                    android:hint="@string/current_location"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="16dp"
+                    android:textSize="16sp"
+                    android:inputType="text" />
+
+                <ImageButton
+                    android:id="@+id/btn_location"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/btn_location_bg"
+                    android:src="@android:drawable/ic_menu_mylocation"
+                    android:contentDescription="@string/get_location" />
+            </LinearLayout>
+
+            <!-- 终点 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏁 终点"
+                android:textSize="14sp"
+                android:textColor="#666"
+                android:layout_marginBottom="8dp" />
+
+            <EditText
+                android:id="@+id/edt_destination"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:background="@drawable/input_bg"
+                android:hint="@string/enter_destination"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:textSize="16sp"
+                android:inputType="text" />
+
+            <!-- 快捷地点 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="常用："
+                    android:textSize="13sp"
+                    android:textColor="#666"
+                    android:layout_gravity="center_vertical" />
+
+                <Button
+                    android:id="@+id/btn_home"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="🏠 家"
+                    android:textSize="13sp"
+                    android:background="@drawable/btn_quick_bg"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btn_company"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="🏢 公司"
+                    android:textSize="13sp"
+                    android:background="@drawable/btn_quick_bg"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btn_school"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:text="🎓 学校"
+                    android:textSize="13sp"
+                    android:background="@drawable/btn_quick_bg" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 平台选择 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_platforms"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <CheckBox
+                android:id="@+id/cb_didi"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🚗 滴滴出行"
+                android:textSize="15sp"
+                android:checked="true"
+                android:buttonTint="#1a73e8" />
+
+            <CheckBox
+                android:id="@+id/cb_amap"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🗺️ 高德打车"
+                android:textSize="15sp"
+                android:checked="true"
+                android:buttonTint="#00bf56" />
+
+            <CheckBox
+                android:id="@+id/cb_t3"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🚕 T3出行"
+                android:textSize="15sp"
+                android:checked="true"
+                android:buttonTint="#00c853" />
+
+            <CheckBox
+                android:id="@+id/cb_huaxiaozhu"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🐷 花小猪"
+                android:textSize="15sp"
+                android:checked="true"
+                android:buttonTint="#ff6b00" />
+
+            <CheckBox
+                android:id="@+id/cb_baidu"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="🔍 百度打车"
+                android:textSize="15sp"
+                android:checked="true"
+                android:buttonTint="#2932e1" />
+        </LinearLayout>
+
+        <!-- 开始比价按钮 -->
+        <Button
+            android:id="@+id/btn_compare"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="@string/start_compare"
+            android:textSize="18sp"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:background="@drawable/btn_compare_bg"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 进度区域 -->
+        <LinearLayout
+            android:id="@+id/progress_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <ProgressBar
+                android:id="@+id/progress_bar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:max="100"
+                android:progress="0"
+                android:progressTint="#1a73e8" />
+
+            <TextView
+                android:id="@+id/progress_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:layout_gravity="center"
+                android:text="@string/preparing"
+                android:textSize="14sp"
+                android:textColor="#666" />
+        </LinearLayout>
+
+        <!-- 结果区域 -->
+        <LinearLayout
+            android:id="@+id/result_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_bg"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/result_title"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <!-- 最便宜结果 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/cheapest_bg"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="16dp"
+                android:gravity="center">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cheapest"
+                    android:textSize="14sp"
+                    android:textColor="#fff" />
+
+                <TextView
+                    android:id="@+id/cheapest_platform"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#fff"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:id="@+id/cheapest_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="¥--"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="#fff" />
+            </LinearLayout>
+
+            <!-- 结果列表 -->
+            <LinearLayout
+                android:id="@+id/result_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:padding="16dp"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/result_item_bg">
+
+    <!-- 排名 -->
+    <TextView
+        android:id="@+id/tv_rank"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:background="@drawable/rank_circle_bg"
+        android:gravity="center"
+        android:text="1"
+        android:textColor="#fff"
+        android:textStyle="bold"
+        android:textSize="14sp" />
+
+    <!-- 平台信息 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:layout_marginStart="12dp">
+
+        <TextView
+            android:id="@+id/tv_platform"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tv_detail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="预计等待 5 分钟"
+            android:textSize="12sp"
+            android:textColor="#999" />
+    </LinearLayout>
+
+    <!-- 价格 -->
+    <TextView
+        android:id="@+id/tv_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¥0.00"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#34a853"
+        android:layout_marginEnd="12dp" />
+
+    <!-- 按钮 -->
+    <Button
+        android:id="@+id/btn_go"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:text="@string/go_taxi"
+        android:textSize="13sp"
+        android:textColor="#fff"
+        android:background="@drawable/btn_go_bg"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp" />
+
+</LinearLayout>
